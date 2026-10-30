@@ -10,7 +10,7 @@ ReefFrame provides **seven** operations. Each has its own parameter dialog and p
 | [[Extract a Snapshot]] | MP4 | Export a single frame | Timestamp 00:00:00 |
 | [[Stabilise Video]] | MP4 | Reduce camera shake | Smoothing radius 15 frames |
 
-**Comparison mode** is supported for Convert, Dehaze, Enhance and Stabilise. See [Comparisons](Comparisons).
+**Comparison mode** is supported for Convert, Dehaze, Enhance and Stabilise. See [[Side-by-Side Comparisons]].
 
 ### Choosing between Dehaze and Enhance
 
