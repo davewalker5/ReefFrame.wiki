@@ -10,7 +10,7 @@ ReefFrame focuses on **conversion, visual adjustments, stabilisation, compressio
 - **[Working with Footage](Working-with-Footage)** — select a folder, process files, monitor jobs and cancel processing.
 - **[Processing Operations](Processing-Operations)** — choose the right tool and see the default settings.
 - **[Presets and Preferences](Presets-and-Preferences)** — save and load processing settings.
-- **[Side‐by‐Side Comparisons](Comparisons)** — compare processed footage against the original.
+- **[[Side‐by‐Side Comparisons]]** — compare processed footage against the original.
 - **[Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting)** — identify missing capabilities and resolve errors.
 
 ## Individual operations
