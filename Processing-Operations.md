@@ -2,13 +2,13 @@ ReefFrame provides **seven** operations. Each has its own parameter dialog and p
 
 | Operation | Input | Purpose | Key defaults |
 | --- | --- | --- | --- |
-| [Convert MOV](Convert-MOV) | MOV | Create an H.264 MP4 | CRF 18, medium, AAC 192k |
-| [Dehaze](Dehaze) | MP4 | Adjust contrast and brightness | Contrast 1.25, brightness −0.020 |
-| [Enhance](Enhance) | MP4 | Combined visual adjustments | Two contrast stages and vibrance 0.30 |
-| [Reduce MP4](Reduce-MP4) | MP4 | Create a smaller copy | CRF 26, slow, copy audio |
-| [Create GIF](Create-GIF) | MP4 | Generate an animated GIF | 8 fps, 480px width |
-| [Snapshot](Snapshot) | MP4 | Export a single frame | Timestamp 00:00:00 |
-| [Stabilise](Stabilise) | MP4 | Reduce camera shake | Smoothing radius 15 frames |
+| [[Convert MOV to MP4]] | MOV | Create an H.264 MP4 | CRF 18, medium, AAC 192k |
+| [[Dehaze]] | MP4 | Adjust contrast and brightness | Contrast 1.25, brightness −0.020 |
+| [[Enhance]] | MP4 | Combined visual adjustments | Two contrast stages and vibrance 0.30 |
+| [[Reduce MP4 File Size]] | MP4 | Create a smaller copy | CRF 26, slow, copy audio |
+| [[Create an Animated GIF]] | MP4 | Generate an animated GIF | 8 fps, 480px width |
+| [[Extract a Snapshot]] | MP4 | Export a single frame | Timestamp 00:00:00 |
+| [[Stabilise Video]] | MP4 | Reduce camera shake | Smoothing radius 15 frames |
 
 **Comparison mode** is supported for Convert, Dehaze, Enhance and Stabilise. See [Comparisons](Comparisons).
 
