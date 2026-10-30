@@ -1,5 +1,3 @@
-# ReefFrame Wiki
-
 Welcome to the **ReefFrame** user guide.
 
 ReefFrame is a Python/PySide6 desktop application for preparing and improving **underwater action-camera footage** using a locally installed [FFmpeg](https://ffmpeg.org/). It grew from Bash scripts developed to process GoPro snorkelling videos from the Maldives, but can also process compatible MOV/MP4 footage from other cameras.
