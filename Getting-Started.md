@@ -1,7 +1,3 @@
-# Getting Started
-
-[← Wiki home](Home)
-
 ## Requirements
 
 - **Python 3.14 or later** to run the application from a source checkout.
