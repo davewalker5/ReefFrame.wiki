@@ -52,5 +52,3 @@ Diagnostic logs are stored separately from preferences, using `QStandardPaths.Ap
 The log is reset each time ReefFrame starts, preventing it from growing indefinitely. It records diagnostic information for the current session.
 
 See [Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting) for the log locations on each platform and further information about troubleshooting.
-
-See [Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting) for logging and tool selection.
