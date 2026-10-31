@@ -27,11 +27,30 @@ ReefFrame rejects unknown keys, presets for another operation, unsupported types
 
 ## Where files are stored
 
-| Platform | Application configuration location |
-| --- | --- |
-| macOS | `~/Library/Application Support/ReefFrame/` |
-| Other platforms | `~/.config/ReefFrame/` |
+ReefFrame uses the standard locations provided by your operating system to store application preferences, presets and diagnostic logs. This avoids requiring you to configure storage locations manually and ensures that application data is kept in the appropriate folders on each platform.
 
-On macOS the **suggested** preset folder is `~/Library/Application Support/ReefFrame/presets`. Preferences and `reefframe.log` live in the application configuration directory. The last-used folder and the window geometry are saved separately from per-operation presets.
+### Preferences and presets
+
+ReefFrame uses Qt's `QStandardPaths.AppConfigLocation` to determine its configuration directory.
+
+| Platform | Application configuration location                                                  |
+| -------- | ----------------------------------------------------------------------------------- |
+| macOS    | `~/Library/Preferences/ReefFrame/ReefFrame/`                                        |
+| Windows  | `%LOCALAPPDATA%/ReefFrame/ReefFrame/`                                               |
+| Linux    | `$XDG_CONFIG_HOME/ReefFrame/ReefFrame/` (normally `~/.config/ReefFrame/ReefFrame/`) |
+
+The configuration directory contains `preferences.ini` and the suggested `presets` folder. The last-used footage folder and window geometry are stored in application preferences, separately from per-operation presets.
+
+When upgrading from an earlier version, ReefFrame copies existing preferences and presets from their previous locations if the corresponding files or folders do not already exist in the new locations. The originals are retained.
+
+Presets explicitly saved to other locations remain wherever you chose to store them.
+
+### Diagnostic logs
+
+Diagnostic logs are stored separately from preferences, using `QStandardPaths.AppLocalDataLocation` with a `logs` subfolder.
+
+The log is reset each time ReefFrame starts, preventing it from growing indefinitely. It records diagnostic information for the current session.
+
+See [Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting) for the log locations on each platform and further information about troubleshooting.
 
 See [Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting) for logging and tool selection.
