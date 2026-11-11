@@ -26,12 +26,13 @@ The smoothing radius is counted in frames either side of the current frame, so w
 
 Larger windows can smooth more movement, but may require additional cropping. Stabilisation cannot eliminate every shake or fix severe motion blur.
 
-## Comparison and Disk Space
+## Using Stabilisation in the Enhancement Pipeline
+
+_Stabilise_ is also an optional stage in the [Enhancement Pipeline](Enhancement-Pipeline). The pipeline performs a motion-analysis pass followed by one final video encode that includes the other selected stages. Unlike the standalone _Stabilise_ comparison route described above, pipeline comparison does not create a separate lossless `FFV1` video intermediate.
+
+## Notes
 
 Comparison mode puts original and stabilised footage alongside one another but its intermediate `FFV1` video can need substantial temporary storage.
 
-If stabilisation is disabled, open _Diagnostics / tool paths_ and inspect the selected FFmpeg build. See [Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting) for more details.
+If stabilisation is disabled, open _Diagnostics / tool paths_ and inspect the selected `FFmpeg` build. See [Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting) for more details.
 
-## Using stabilisation in the Enhancement Pipeline
-
-_Stabilise_ is also an optional stage in the [Enhancement Pipeline](Enhancement-Pipeline). The pipeline performs a motion-analysis pass followed by one final video encode that includes the other selected stages. Unlike the standalone _Stabilise_ comparison route described above, pipeline comparison does not create a separate lossless `FFV1` video intermediate.
