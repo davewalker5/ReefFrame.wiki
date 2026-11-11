@@ -1,37 +1,43 @@
-Every operation ships with a **version-1 JSON default** under `src/config/defaults`. These shipped defaults are immutable within the application and can be restored at any time.
+_ReefFrame_ includes shipped defaults, reusable JSON presets and persistent user preferences. These serve different purposes:
 
-## Save and load a preset
+- **Defaults** restore the application's initial settings
+- **Presets** are explicitly saved configuration files you can reload or share
+- **Preferences** remember your working choices automatically between sessions
+
+## Save and Load a Preset
 
 In an operation's parameter dialog:
 
-1. Adjust the settings to suit the footage.
-2. Choose **Save preset as** to export the settings to a named JSON file.
-3. Use **Load preset** to import that file again later.
-4. Restore defaults if you want to return to the shipped configuration.
+1. Adjust the settings to suit the footage
+2. Choose _Save preset as_ to export a named JSON preset
+3. Use _Load preset_ to import it later
+4. Choose _Load default_ to restore the defaults
 
-Presets are **specific to their operation** and contain three top-level members:
+The _Enhancement Pipeline_ also offers _Load preset_ from its initial stage selection dialog, allowing a saved selection of stages to be restored before opening the settings sections.
 
-```json
-{
-  "version": 1,
-  "operation": "<operation identifier>",
-  "settings": {
-    "<setting name>": "<operation-specific value>"
-  }
-}
-```
+Presets are operation-specific, validated on import, and separate from the automatically remembered last-used settings.
 
-This is an **illustration of the JSON structure**, not a valid preset to import. Actual `settings` fields must exactly match the operation's supported schema and types.
+### Older Enhance Presets
 
-ReefFrame rejects unknown keys, presets for another operation, unsupported types and values outside allowed ranges. Defaults can always be recovered.
+The former fixed _Enhance_ operation contained brightness, two contrast stages and vibrance. The _Enhancement Pipeline_ has selectable stages but no vibrance stage so older _Enhance_ presets are not accepted by the _Enhancement Pipeline_ and if an attempt is made to load one the application reports that the configuration must be recreated.
 
-## Where files are stored
+## Remembered Settings
 
-ReefFrame uses the standard locations provided by your operating system to store application preferences, presets and diagnostic logs. This avoids requiring you to configure storage locations manually and ensures that application data is kept in the appropriate folders on each platform.
+_ReefFrame_ remembers:
 
-### Preferences and presets
+- The last-selected _Enhancement Pipeline_ stages
+- The last-used parameters for each pipeline stage
+- The last-used settings for standalone processing operations
+- The last directory used to load or save a preset
+- Existing application preferences such as the footage folder and window geometry
 
-ReefFrame uses Qt's `QStandardPaths.AppConfigLocation` to determine its configuration directory.
+These choices persist across application restarts. _Load default_ deliberately restores shipped defaults rather than loading the last used settings.
+
+## Where Files are Stored
+
+The application uses operating-system locations provided by Qt to store user preferences and log files.
+
+### User Preferences and Presets
 
 | Platform | Application configuration location                                                  |
 | -------- | ----------------------------------------------------------------------------------- |
@@ -39,16 +45,8 @@ ReefFrame uses Qt's `QStandardPaths.AppConfigLocation` to determine its configur
 | Windows  | `%LOCALAPPDATA%/ReefFrame/ReefFrame/`                                               |
 | Linux    | `$XDG_CONFIG_HOME/ReefFrame/ReefFrame/` (normally `~/.config/ReefFrame/ReefFrame/`) |
 
-The configuration directory contains `preferences.ini` and the suggested `presets` folder. The last-used footage folder and window geometry are stored in application preferences, separately from per-operation presets.
-
-When upgrading from an earlier version, ReefFrame copies existing preferences and presets from their previous locations if the corresponding files or folders do not already exist in the new locations. The originals are retained.
-
-Presets explicitly saved to other locations remain wherever you chose to store them.
+The configuration directory contains `preferences.ini` and the suggested `presets` folder, though presets may be explicitly saved elsewhere.
 
 ### Diagnostic logs
 
-Diagnostic logs are stored separately from preferences, using `QStandardPaths.AppLocalDataLocation` with a `logs` subfolder.
-
-The log is reset each time ReefFrame starts, preventing it from growing indefinitely. It records diagnostic information for the current session.
-
-See [Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting) for the log locations on each platform and further information about troubleshooting.
+Diagnostic logs are stored separately from preferences, using `QStandardPaths.AppLocalDataLocation` with a `logs` subfolder. The log is reset at each application start.
