@@ -20,9 +20,9 @@ The _Enhancement Pipeline_ first displays a stage selection dialog and then disp
 
 You can restore defaults, load a saved preset or use the settings _ReefFrame_ remembered from a previous session. See [Presets and Preferences](Presets-and-Preferences) for details.
 
-For batches, leave the output filename blank to allow _ReefFrame_ to construct a distinct destination name for each source. A shared custom filename can cause collisions, in which case later outputs may be skipped.
+Existing outputs are skipped unless _Overwrite existing outputs_ is enabled.
 
-Existing outputs are skipped unless _Overwrite existing outputs_ is enabled. The original source file is never a valid destination, even if overwriting is permitted.
+When processing batches, it's important to leave the output filename blank to allow _ReefFrame_ to construct a distinct destination name for output. A shared custom filename can cause collisions, in which case later outputs may be skipped.
 
 ## Trial Processing
 
