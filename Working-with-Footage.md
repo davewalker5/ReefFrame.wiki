@@ -2,7 +2,7 @@
 
 Choose a footage folder in _ReefFrame_. The sortable file table shows `.mp4` and `.mov` files in that folder only - subfolders are not scanned.
 
-The _Convert MOV to MP4_ operation accepts MOV files while the other video operations accept MP4. Processed outputs remain eligible for later processing, although repeated encoding can affect quality. The [Enhancement Pipeline](Enhance) can combine selected MP4 operations without creating an encoded video between stages.
+The _Convert MOV to MP4_ operation accepts MOV files while the other video operations accept MP4. Processed outputs remain eligible for later processing, although repeated encoding can affect quality. The [Enhancement Pipeline](Enhancement-Pipeline) can combine selected MP4 operations without creating an encoded video between stages.
 
 ## Process Selected Files
 
