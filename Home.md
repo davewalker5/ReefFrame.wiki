@@ -23,12 +23,10 @@ The _Enhancement Pipeline_ is useful when you want to combine several compatible
 
 Use the standalone operations when you want just one focused adjustment, or want to experiment with it separately.
 
-## Start here
+## Start Here
 
-- **[Getting Started](Getting-Started)** — requirements, installation and your first processing job.
-- **[Working with Footage](Working-with-Footage)** — select footage, run batches or trials, monitor jobs and cancel processing.
-- **[Processing Operations](Processing-Operations)** — choose between the configurable pipeline and standalone tools.
-- **[Enhancement Pipeline](Enhance)** — select stages and configure a combined enhancement job.
-- **[Presets and Preferences](Presets-and-Preferences)** — reuse presets and understand remembered settings.
-- **[[Side‐by‐Side Comparisons]]** — compare processed footage against the original.
-- **[Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting)** — identify missing capabilities and resolve errors.
+- **[Getting Started](Getting-Started)** — requirements, installation and your first processing job
+- **[Working with Footage](Working-with-Footage)** — select footage, run batches or trials, monitor jobs and cancel processing
+- **[Enhancement Pipeline](Enhance)** — select stages and configure a combined enhancement job
+- **[Presets and Preferences](Presets-and-Preferences)** — reuse presets and understand remembered settings
+- **[Diagnostics and Troubleshooting](Diagnostics-and-Troubleshooting)** — identify missing capabilities and resolve errors
