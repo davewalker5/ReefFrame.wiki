@@ -9,11 +9,12 @@
 ## Processing Operations
 
 - [[Enhancement Pipeline|Enhancement-Pipeline]]
-- [[Convert MOV to MP4|Convert-MOV-to-MP4]]
 - [[Colour Correction|Colour-Correction]]
+- [[Contrast Enhancement|Contrast-Enhancement]]
+- [[Convert MOV to MP4|Convert-MOV-to-MP4]]
+- [[Create an Animated GIF|Create-an-Animated-GIF]]
 - [[Dehaze|Dehaze]]
+- [[Extract a Snapshot|Extract-a-Snapshot]]
 - [[Gamma Correction and Shadow Uplift|Gamma-Correction-and-Shadow-Uplift]]
 - [[Reduce MP4 File Size|Reduce-MP4-File-Size]]
-- [[Create an Animated GIF|Create-an-Animated-GIF]]
-- [[Extract a Snapshot|Extract-a-Snapshot]]
 - [[Stabilise Video|Stabilise-Video]]
