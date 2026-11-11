@@ -8,7 +8,7 @@ It is not a timeline-based video editor, a publishing tool, or a physical underw
 
 | Operation                            | Input                                | Purpose                        | Key settings or defaults                 |
 | ------------------------------------ | ------------------------------------ | ------------------------------ | ---------------------------------------- |
-| [[Enhance]]                            | MP4                            | Select and combine processing stages     | Initial selection: Stabilise, Dehaze, Reduce Size; remembers last-used selection |
+| [Enhancement Pipeline](Enhance)                            | MP4                            | Select and combine processing stages     | Initial selection: Stabilise, Dehaze, Reduce Size; remembers last-used selection |
 | [[Convert MOV to MP4                 | Convert-MOV]]                        | MOV                            | Create an H.264 MP4                      | CRF 18, medium, AAC 192k                                                         |
 | [[Colour Correction                  | Colour-Correction]]                  | MP4                            | Adjust red, green and blue channel gains | Neutral gain `1.000` per channel                                                 |
 | Contrast Enhancement                 | MP4                                  | Adjust contrast independently  | Configurable contrast                    |
