@@ -13,7 +13,7 @@ It is also available as an optional stage in the [Enhancement Pipeline](Enhancem
 
 For each channel, `1.000` means no adjustment, a smaller value reduces its contribution and a larger value increases it.
 
-## Limitations
+## Notes
 
 Boosting weak channels can amplify noise, strong adjustments can cause clipping, and reducing a dominant channel may darken the result.
 
