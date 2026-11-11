@@ -10,7 +10,7 @@ _ReefFrame_ checks available codecs and filters, enabling only those operations 
 | ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | FFmpeg/FFprobe missing                                  | Install both tools and inspect their paths in Diagnostics                                             |
 | Stabilise unavailable                                   | Confirm both `vidstabdetect` and `vidstabtransform` are present in the active FFmpeg build            |
-| An operation is disabled                                | The chosen FFmpeg build may lack its required encoder or filter                                       |
+| An operation is disabled                                | The chosen `FFmpeg` build may lack its required encoder or filter                                       |
 | File not eligible                                       | Convert uses MOV; other operations use MP4                                                            |
 | Output skipped                                          | A destination already exists, or a shared custom filename caused a collision                          |
 | MP4 audio copy failed                                   | For Reduce, try AAC conversion if source audio is incompatible with the output container              |
