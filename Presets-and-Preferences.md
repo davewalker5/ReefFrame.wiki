@@ -1,8 +1,10 @@
-_ReefFrame_ includes shipped defaults, reusable JSON presets and persistent user preferences. These serve different purposes:
+_ReefFrame_ includes shipped defaults and support for reusable JSON presets and persistent user preferences:
 
-- **Defaults** restore the application's initial settings
-- **Presets** are explicitly saved configuration files you can reload or share
-- **Preferences** remember your working choices automatically between sessions
+| Type             | Purpose                                                      |
+| ---------------- | ------------------------------------------------------------ |
+| Shipped Defaults | Restore the application's initial settings                   |
+| Presets          | Explicitly saved configuration files you can reload or share |
+| Preferences      | Remember your working choices automatically between sessions |
 
 ## Save and Load a Preset
 
