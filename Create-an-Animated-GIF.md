@@ -1,6 +1,6 @@
 _Create GIF_ converts an MP4 into an animated GIF, useful for short looping visual examples.
 
-## Documented default settings
+## Settings
 
 | Setting     | Default                             |
 | ----------- | ----------------------------------- |
