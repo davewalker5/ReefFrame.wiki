@@ -55,8 +55,8 @@ Pipeline presets record which stages are enabled and the parameters for each. Pr
 
 For further detail, see [Presets and Preferences](Presets-and-Preferences).
 
-## What to Expect
+## Notes
 
 - Combining Dehaze and Contrast Enhancement applies two contrast adjustments, so inspect highlights and shadow detail for clipping or loss of information
 - Aggressive shadow lifting or colour-channel gains may reveal noise or clip colour values
-- The pipeline adjusts recorded image data; it does _not_ restore information that the camera never captured
+- The pipeline adjusts recorded image data - it does _not_ restore information that the camera never captured
