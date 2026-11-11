@@ -22,7 +22,9 @@ _Stabilise_ reduces unwanted camera movement using FFmpeg's `VidStab` filters. I
 | Audio               | AAC, 192 kbit/s   |
 | MP4 layout          | `faststart`       |
 
-The smoothing radius counted in frames, so with radius 15 the smoothing window covers 31 frames. Larger windows can smooth more movement, but may require additional cropping. Stabilisation cannot eliminate every shake or fix severe motion blur.
+The smoothing radius is counted in frames either side of the current frame, so with radius 15 the smoothing window covers 31 frames.
+
+Larger windows can smooth more movement, but may require additional cropping. Stabilisation cannot eliminate every shake or fix severe motion blur.
 
 ## Comparison and Disk Space
 
@@ -32,4 +34,4 @@ If stabilisation is disabled, open _Diagnostics / tool paths_ and inspect the se
 
 ## Using stabilisation in the Enhancement Pipeline
 
-Stabilise is also an optional first stage in the [Enhancement Pipeline](Enhance). The combined pipeline performs a motion-analysis pass followed by one final video encode that includes the other selected stages and unlike the standalone Stabilise comparison route described above, pipeline comparison does not create a separate lossless `FFV1` video intermediate.
+_Stabilise_ is also an optional stage in the [Enhancement Pipeline](Enhancement-Pipeline). The pipeline performs a motion-analysis pass followed by one final video encode that includes the other selected stages. Unlike the standalone _Stabilise_ comparison route described above, pipeline comparison does not create a separate lossless `FFV1` video intermediate.
