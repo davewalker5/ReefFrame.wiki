@@ -1,6 +1,6 @@
 _Reduce_ creates a separate, compressed MP4 output, leaving the source file intact. It is useful when preparing footage for storage or later distribution.
 
-## Documented default settings
+## Settings
 
 | Setting        | Default           |
 | -------------- | ----------------- |
