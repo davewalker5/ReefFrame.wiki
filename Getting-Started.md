@@ -1,16 +1,17 @@
 ## Requirements
 
-- **Python 3.14 or later** to run the application from a source checkout.
-- **FFmpeg and FFprobe**, installed separately from Python dependencies.
-- FFmpeg features needed for the operation you intend to use. In particular, stabilisation needs **both `vidstabdetect` and `vidstabtransform`**.
+- Python 3.14 or later
+- `FFmpeg` and `FFprobe`, installed separately from Python dependencies
+- The filters and encoders required for your selected operation or _Enhancement Pipeline_ stages
+- Stabilisation requires both `vidstabdetect` and `vidstabtransform`.
 
-The FFmpeg build should provide `libx264`, AAC encoding and the EQ, vibrance and palette filters for the respective operations. The application inspects executable capabilities: a missing feature disables only the affected operation.
+The `FFmpeg` build should provide `libx264`, AAC encoding and applicable EQ, colour-channel, shadow and palette filters. _ReefFrame_ inspects executable capabilities and a missing feature affects operations or pipeline stages that require it rather than every unrelated tool.
 
-On macOS, Homebrew installations under `/opt/homebrew` and `/usr/local` are supported. A suitably compiled `ffmpeg-full` build may supply VidStab, but the formula name is not proof of filter support.
+On macOS, Homebrew installations under `/opt/homebrew` and `/usr/local` are supported.
 
-## Install from source
+## Install from Source
 
-In a checkout of the ReefFrame repository, run:
+From a _ReefFrame_ checkout:
 
 ```sh
 python3 -m venv .venv
@@ -19,37 +20,26 @@ python -m pip install -e '.[dev]'
 reefframe
 ```
 
-As an alternative to the `reefframe` command, after dependencies have been installed:
+Alternatively, after installing dependencies:
 
 ```sh
 python src/main.py
 ```
 
-The developer installation (`.[dev]`) follows the project's documented source-checkout workflow.
+## Choosing the Right FFmpeg Installation
 
-## Choosing the right FFmpeg installation
-
-If several FFmpeg builds are installed, ReefFrame can use the one appearing first on `PATH`. Alternatively, specify the **absolute paths** to FFmpeg and FFprobe in **Diagnostics / tool paths**. This panel displays the selected paths and detected build versions.
-
-For an installation with VidStab, check that the selected FFmpeg executable exposes the relevant filters:
+If multiple `FFmpeg` builds are installed, _ReefFrame_ can use the first one on `PATH`, or you can set absolute `FFmpeg` and `FFprobe` paths under _Diagnostics / tool paths_. To check VidStab availability:
 
 ```sh
 ffmpeg -hide_banner -filters
 ```
 
-Look for `vidstabdetect` and `vidstabtransform` in its output.
+Look for `vidstabdetect` and `vidstabtransform`.
 
-## First processing job
+## First Processing Job
 
-1. Open ReefFrame and choose the folder containing your videos.
-2. Select a file in the file table.
-3. Choose a compatible processing operation.
-4. Select **Process selected**.
-5. Review the operation's parameter dialog; load defaults or a preset if needed.
-6. Choose **OK** to start, then monitor progress and the log.
-
-See [Working with Footage](Working-with-Footage) for batch processing and output behaviour.
-
-## Installed macOS application
-
-A developer-built `dist/ReefFrame.app` can be copied to Applications and opened from Finder. **FFmpeg is still an external prerequisite**; the application bundle does not remove that requirement. See [Development and Packaging](Development-and-Packaging) for build and distribution notes.
+1. Open _ReefFrame_ and choose the folder containing your footage
+2. Select a file in the table
+3. Choose an operation from the _Operation_ menu
+4. Choose _Process selected_
+5. Adjust settings, load defaults or a preset if needed, then start the job and monitor progress in the log
