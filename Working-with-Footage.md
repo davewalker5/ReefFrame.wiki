@@ -26,7 +26,7 @@ When processing batches, it's important to leave the output filename blank to al
 
 ## Trial Processing
 
-Trial mode processes a selected time offset and interval so you can evaluate settings on a representative part of the recording before running the full video. It is particularly useful for difficult lighting, strong colour casts or camera motion.
+Trial mode processes a section of the input movie of specified duration, beginning at a specified offset. This allows you to evaluate settings on a representative part of the recording before running the full video and is particularly useful for difficult lighting, strong colour casts or camera motion.
 
 Trial mode is off by default and is disabled when multiple files are selected, the source duration is unknown, or _Process all eligible_ is used to start processing. Trial interval settings apply to the current job and are not stored in Enhancement Pipeline presets.
 
