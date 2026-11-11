@@ -16,7 +16,7 @@ Choose _Process all eligible_ to process every suitable file in the selected fol
 
 Standalone operations have their own settings dialogs.
 
-The _Enhancement Pipeline_ first displays a stage selection dialog and then displays a sectioned settings dialog for the chosen stages. _Change operations..._ on the second dialog lets you return to stage selection without losing edits made during the current configuration session.
+The _Enhancement Pipeline_ first displays a stage selection dialog and then displays a settings dialog with sections for each of the chosen stages. _Change operations..._ on the second dialog lets you return to stage selection without losing edits made during the current configuration session.
 
 You can restore defaults, load a saved preset or use the settings _ReefFrame_ remembered from a previous session. See [Presets and Preferences](Presets-and-Preferences) for details.
 
