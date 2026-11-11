@@ -1,4 +1,4 @@
-Stabilise reduces unwanted camera movement using FFmpeg's `VidStab` filters. It requires a selected `FFmpeg` build with both `vidstabdetect` and `vidstabtransform` so without those filters this operation is unavailable, although other supported operations continue to work.
+_Stabilise_ reduces unwanted camera movement using FFmpeg's `VidStab` filters. It requires a selected `FFmpeg` build with both `vidstabdetect` and `vidstabtransform` so without those filters this operation is unavailable, although other supported operations continue to work.
 
 ## How Stabilisation Works
 
