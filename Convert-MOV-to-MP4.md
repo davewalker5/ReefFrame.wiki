@@ -1,4 +1,4 @@
-Convert compatible MOV video into an H.264 MP4 file. This is useful when preparing recordings for tools or workflows that expect MP4.
+_Convert_ converts compatible MOV video into an H.264 MP4 file, which is the required format for all of the other _ReefFrame_ operations.
 
 ## Documented default settings
 
@@ -11,7 +11,12 @@ Convert compatible MOV video into an H.264 MP4 file. This is useful when prepari
 | Audio          | AAC, 192 kbit/s   |
 | MP4 layout     | `faststart`       |
 
-Choose Convert, select one or more MOV files and open its settings dialog. You can run it on selected files or all eligible files in the folder. ReefFrame preserves the original MOV.
+Choose _Convert_ and either:
+
+- Select one or more MOV files and click `Process selected ...` or;
+- Select the folder containing the MOV files for conversion and click `Process all eligible`
+
+The original MOV file is preserved.
 
 ## Notes
 
