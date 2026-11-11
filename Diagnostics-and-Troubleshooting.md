@@ -6,17 +6,17 @@ _ReefFrame_ checks available codecs and filters, enabling only those operations 
 
 ## Common problems
 
-| Symptom                                      | What to check                                                                                                                           |
-| -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| FFmpeg/FFprobe missing                       | Install both tools and inspect their paths in Diagnostics                                                                               |
-| Stabilise unavailable                        | Confirm both `vidstabdetect` and `vidstabtransform` are present in the active FFmpeg build                                              |
-| An operation is disabled                     | The chosen FFmpeg build may lack its required encoder or filter                                                                         |
-| File not eligible                            | Convert uses MOV; other operations use MP4. The folder scan is non-recursive                                                            |
-| Output skipped                               | A destination already exists, or a shared custom filename caused a collision. Enable overwrite only when intentional                    |
-| MP4 audio copy failed                        | For Reduce, try AAC conversion if source audio is incompatible with the output container                                                |
-| Old Enhance preset is rejected               | The former fixed Enhance preset includes vibrance; recreate it using the new pipeline format                                            |
-| A file fails during a batch                  | Inspect the per-file error and log; later files normally continue                                                                       |
-| Stabilise comparison uses lots of disk space | For standalone Stabilise, the FFV1 temporary comparison intermediate can be large; the combined Enhancement Pipeline does not create it |
+| Symptom                                                 | What to check                                                                                         |
+| ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| FFmpeg/FFprobe missing                                  | Install both tools and inspect their paths in Diagnostics                                             |
+| Stabilise unavailable                                   | Confirm both `vidstabdetect` and `vidstabtransform` are present in the active FFmpeg build            |
+| An operation is disabled                                | The chosen FFmpeg build may lack its required encoder or filter                                       |
+| File not eligible                                       | Convert uses MOV; other operations use MP4                                                            |
+| Output skipped                                          | A destination already exists, or a shared custom filename caused a collision                          |
+| MP4 audio copy failed                                   | For Reduce, try AAC conversion if source audio is incompatible with the output container              |
+| Old Enhance preset is rejected                          | The former fixed Enhance preset includes vibrance - recreate the preset using the new pipeline format |
+| A file fails during a batch                             | Inspect the per-file error and log - later files normally continue                                    |
+| Standalone stabilise comparison uses lots of disk space | For standalone Stabilise, the `FFV1` temporary comparison intermediate can be large                   |
 
 ## Logs and Failure Behaviour
 
