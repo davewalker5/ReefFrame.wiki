@@ -1,6 +1,6 @@
 _Dehaze_ adjusts the contrast and brightness of an MP4 recording to reduce the appearance of haze.
 
-## Documented default settings
+## Settings
 
 | Setting        | Default            |
 | -------------- | ------------------ |
