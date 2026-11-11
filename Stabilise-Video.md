@@ -8,7 +8,7 @@ _Stabilise_ reduces unwanted camera movement using FFmpeg's `VidStab` filters. I
 | 2   | Apply corrections   | `vidstabtransform` uses the transform data to create the stabilised video                                                                               |
 | 3   | Optional comparison | In comparison mode, a separate lossless `FFV1` intermediate is used before building the side-by-side output. This avoids a shared-frame VidStab issue |
 
-## Default settings
+## Settings
 
 | Setting             | Default           |
 | ------------------- | ----------------- |
