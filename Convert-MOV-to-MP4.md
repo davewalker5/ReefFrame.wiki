@@ -1,6 +1,6 @@
 _Convert_ converts compatible MOV video into an H.264 MP4 file, which is the required format for all of the other _ReefFrame_ operations.
 
-## Documented default settings
+## Settings
 
 | Setting        | Default           |
 | -------------- | ----------------- |
