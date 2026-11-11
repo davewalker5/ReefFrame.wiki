@@ -11,7 +11,7 @@ _Reduce_ creates a separate, compressed MP4 output, leaving the source file inta
 | Audio          | Copy source audio |
 | MP4 layout     | `faststart`       |
 
-The dialog also supports AAC audio conversion and explicit audio removal. If copying the original audio causes an MP4 compatibility error, try AAC instead.
+The operation supports AAC audio conversion and explicit audio removal. If copying the original audio causes an MP4 compatibility error, try AAC instead.
 
 ## Notes
 
