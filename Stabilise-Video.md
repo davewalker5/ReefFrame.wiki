@@ -22,7 +22,7 @@ _Stabilise_ reduces unwanted camera movement using FFmpeg's `VidStab` filters. I
 | Audio               | AAC, 192 kbit/s   |
 | MP4 layout          | `faststart`       |
 
-The smoothing setting is a radius counted in frames, so with radius 15 the smoothing window covers 31 frames. Larger windows can smooth more movement, but may require additional cropping. Stabilisation cannot eliminate every shake or fix severe motion blur.
+The smoothing radius counted in frames, so with radius 15 the smoothing window covers 31 frames. Larger windows can smooth more movement, but may require additional cropping. Stabilisation cannot eliminate every shake or fix severe motion blur.
 
 ## Comparison and Disk Space
 
