@@ -4,6 +4,7 @@
 - [[Getting Started|Getting-Started]]
 - [[Working with Footage|Working-with-Footage]]
 - [[Presets and Preferences|Presets-and-Preferences]]
+- [[CPU Utilisation|CPU-Utilisation]]
 - [[Diagnostics and Troubleshooting|Diagnostics-and-Troubleshooting]]
 
 ## Processing Operations
