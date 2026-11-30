@@ -14,7 +14,7 @@ The selection is saved as an application preference and takes effect from the ne
 
 ## Implementation
 
-_ReefFrame_ processes files and runs each phase in the processing pipeline sequentially with the _FFmpeg_ runner applying the preset to each video input, the output encoder and both simple and complex filter graphs. For VidStab builds with OpenMP support [^1], the application also applies the thread setting to the video-stabilisation phase.
+_ReefFrame_ processes files and runs each phase in the processing pipeline sequentially with the _FFmpeg_ runner applying the preset to each video input, the output encoder and both simple and complex filter graphs. For VidStab builds with OpenMP support <sup>1</sup>, the application also applies the thread setting to the video-stabilisation phase.
 
 It should be noted that the presets are thread-count _requests_, that multiple components of an _FFmpeg_ pipeline may operate concurrently and that the actual number of active threads and CPU utilisation depend on the filters, codecs, _FFmpeg_ build, workload and hardware. A request for one thread per configured stage does not mean that the entire _FFmpeg_ process is restricted to a single thread.
 
@@ -112,4 +112,4 @@ For this workload, the restricted presets were especially effective with _Low_ r
 
 ## Footnotes
 
-[^1]: OpenMP (Open Multi-Processing) is an open standard for parallel programming.
+1. OpenMP (Open Multi-Processing) is an open standard for parallel programming
